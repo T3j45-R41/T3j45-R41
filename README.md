@@ -11,7 +11,7 @@
 
 
 ### 🏅 Certifications
-- AWS Certified Cloud Practitioner (CLF-C02) — 2024
+- AWS Certified Cloud Practitioner (CLF-C02) — 2026
 
 ### 📈 Currently
 - Solving DSA problems daily
