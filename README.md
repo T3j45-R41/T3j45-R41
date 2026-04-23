@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Tejas 👋
 
-<!--
-**T3j45-R41/T3j45-R41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd year CS student | C++ • Java • SQL | AWS Certified
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I'm working with
+- **Languages:** C, C++, Java, SQL
+- **Tools:** Git, Linux, AWS
+- **Currently learning:** Python, Flask, Data Structures
+
+
+### 🏅 Certifications
+- AWS Certified Cloud Practitioner (CLF-C02) — 2024
+
+### 📈 Currently
+- Solving DSA problems daily
+- Building a notes web app in Python/Flask
+- Preparing for summer internships
+
+---
+📫 Reach me at: tejaskumarrai@email.com
