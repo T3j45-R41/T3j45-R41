@@ -1,6 +1,6 @@
 # Hi, I'm Tejas 👋
 
-2nd year CS student | C++ • Java • SQL | AWS Certified
+3rd year CS student | C++ • Java • SQL | AWS Certified
 
 ---
 
